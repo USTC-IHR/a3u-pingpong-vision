@@ -1,0 +1,2 @@
+-r requirements-face-table.txt
+matplotlib>=3.9,<4

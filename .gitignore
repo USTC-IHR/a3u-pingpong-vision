@@ -7,6 +7,8 @@ logs/
 __pycache__/
 *.pyc
 .venv/
+.deps/
+.matplotlib-cache/
 
 # Local robot credentials; never commit.
 /ROBOT_ACCESS.local.md
